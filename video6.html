@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>YourTube</title>
+    <link rel="stylesheet" href="style.css">
+    <base target="_self">
+    <link rel="icon" href="Media/logo.png">
+</head>
+<body>
+
+    <header class="header">
+
+        <div class="left-header">
+            <button class="icon-btn" id="menuBtn">☰</button>
+            <div class="logo">
+                <img src="Media/logo.png" alt="logo" width="40px">
+                <p>YourTube</p>
+            </div>
+        </div>
+
+        <div class="right-header">
+            <img class="user-profile" src="Media/default-avatar-profile-icon.avif"
+                alt="Profile">
+        </div>
+
+    </header>
+
+    <!-- SIDEBAR -->
+    <div class="sidebar" id="sidebar" data-open="true">
+
+        <div class="side-section">
+            <a class="side-link " href="index.html">🏠 <p>Home</p></a>
+            <a class="side-link" href="shorts1.html">▶️ <p>Shorts</p></a>
+            <a class="side-link" href="songs.html">🎵 <p>Songs</p></a>
+        </div>
+
+        <hr>
+
+        <div class="side-section">
+            <h3>You &gt</h3>
+            <a class="side-link" href="about.html">✨ <p>About</p></a>
+            <a class="side-link" href="help.html">❓ <p>Help</p></a>
+            <a class="side-link" href="contact.html">📞 <p>Contact</p></a>
+        </div>
+
+    </div>
+
+    <div class="main-content" id="mainContent">
+        <video id="myVideo" controls src="Media/video6.mp4" autoplay></video>
+        <div class="video-info">
+            <img src="Media/profile6.jpg" class="channel-img">
+            <div>
+                <h3>I Tried to Code a Chess Engine. It Broke Me.</h3>
+                <p>commonLuke</p>
+                <p>769K views · 7 mo ago</p>
+            </div>
+        </div>
+        <br>
+        <a class="next" href="video5.html" target="_self">&lt; Previous</a>
+        <button class="next" title="open on YouTube">
+            <a href="https://www.youtube.com/watch?v=UqCXwP1F-ho" target="_blank">
+                <img src="Media/logo.ico">
+            </a>
+        </button>
+        <a class="next" href="video7.html" target="_self">Next &gt;</a>
+    </div>
+
+    <script src="java.js"></script>
+    
+</body>
+</html>

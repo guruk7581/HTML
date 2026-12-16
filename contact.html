@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact</title>
+    <link rel="stylesheet" href="style.css">
+    <base target="_self">
+    <link rel="icon" href="Media/logo.png">
+    <style>
+        .form-column {
+      flex: 1.3;
+      background-color: #1e1e1e;
+      padding: 28px;
+      border-radius: 12px;
+      border: 1px solid #2a2a2a;
+    }
+
+    .form-column h2 {
+      font-size: 1.4rem;
+      color: #ffffff;
+      margin-bottom: 18px;
+    }
+
+    .form-group {
+      margin-bottom: 16px;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 6px;
+      font-size: 0.92rem;
+      color: #e0e0e0;
+    }
+
+    input,
+    select,
+    textarea {
+      width: 100%;
+      padding: 10px 12px;
+      background-color: #121212;
+      border: 1px solid #333333;
+      border-radius: 8px;
+      color: #ffffff;
+      font-family: inherit;
+      font-size: 0.95rem;
+    }
+
+    input:focus,
+    select:focus,
+    textarea:focus {
+      outline: none;
+      border-color: #a349a4;
+    }
+
+    .submit-btn {
+      background-color: #a349a4;
+      color: #ffffff;
+      border: none;
+      padding: 11px 24px;
+      border-radius: 20px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+      width: 100%;
+      margin-top: 6px;
+    }
+
+    .submit-btn:hover {
+      background-color: #823c84;
+    }
+
+    /* Confirmation Banner (Hidden by default) */
+    .success-msg {
+      display: none;
+      background-color: #163020;
+      border: 1px solid #2ea043;
+      color: #7ee787;
+      padding: 12px 16px;
+      border-radius: 8px;
+      margin-top: 16px;
+      font-size: 0.92rem;
+    }
+    </style>
+</head>
+<body>
+
+    <header class="header">
+
+        <div class="left-header">
+            <button class="icon-btn" id="menuBtn">☰</button>
+            <div class="logo">
+                <img src="Media/logo.png" alt="logo" width="40px">
+                <p>YourTube</p>
+            </div>
+        </div>
+
+        <div class="right-header">
+            <img class="user-profile" src="Media/default-avatar-profile-icon.avif" alt="Profile">
+        </div>
+
+    </header>
+
+    <!-- SIDEBAR -->
+    <div class="sidebar" id="sidebar" data-open="true">
+
+        <div class="side-section">
+            <a class="side-link" href="index.html">🏠 <p>Home</p></a>
+            <a class="side-link" href="shorts1.html">▶️ <p>Shorts</p></a>
+        </div>
+
+        <hr>
+
+        <div class="side-section">
+            <h3>You &gt</h3>
+            <a class="side-link" href="about.html">✨ <p>About</p></a>
+            <a class="side-link" href="help.html">❓ <p>Help</p></a>
+            <a class="side-link active" href="contact.html">📞 <p>Contact</p></a>
+        </div>
+
+    </div>
+
+    <div class="help-container">
+
+        <div class="help-hero">
+            <h1>Contact <span class="highlight-red">YourTube</span></h1>
+            <p>Have questions about this website, suggestions for new contemporary skill tutorials, or feedback on the site? Reach out to our team below.</p>
+        </div>
+
+        <div class="quick-grid">
+            <div class="quick-card">
+                <h3>📧 Website Email</h3>
+                <p>For general questions or feedback about our prototype:</p>
+                <p class="highlight-text">team@yourtube-website.local</p>
+            </div>
+
+            <div class="quick-card">
+                <h3>💡 Suggest a Skill Topic</h3>
+                <p>Want to see tutorials on a specific modern tool, coding framework, or creative workflow? Use the form to send us your topic idea.</p>
+            </div>
+
+            <div class="quick-card">
+                <h3>🛠️ About This Build</h3>
+                <p>YourTube is a student/developer web website built with HTML, CSS, and JavaScript to showcase distraction-free skill learning.</p>
+            </div>
+
+            <div class="form-column">
+            <h2>Send a Message</h2>
+
+            <form id="contactForm">
+                <div class="form-group">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" placeholder="Enter your name" required />
+                </div>
+
+                <div class="form-group">
+                <label for="email">Your Email</label>
+                <input type="email" id="email" placeholder="you@example.com" required />
+                </div>
+
+                <div class="form-group">
+                <label for="subject">Topic</label>
+                <select id="subject">
+                    <option value="feedback">General Website Feedback</option>
+                    <option value="suggestion">Suggest a Contemporary Skill</option>
+                    <option value="bug">Report a Bug / Broken Video</option>
+                    <option value="other">Other</option>
+                </select>
+                </div>
+
+                <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" rows="4" placeholder="Write your message here..." required></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn">Send Message</button>
+
+                <div id="successBanner" class="success-msg">
+                ✓ Thanks! Your message has been recorded for the YourTube website team.
+                </div>
+            </form>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script>
+        const contactForm = document.getElementById("contactForm");
+        const successBanner = document.getElementById("successBanner");
+
+        contactForm.addEventListener("submit", (event) => {
+            event.preventDefault(); // Prevents page reload since there is no backend
+            successBanner.style.display = "block";
+            contactForm.reset();
+        });
+    </script>
+
+  <script src="java.js"></script>
+
+</body>
+</html>

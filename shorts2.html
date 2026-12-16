@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>YourTube</title>
+    <link rel="stylesheet" href="style.css">
+    <base target="_self">
+    <link rel="icon" href="Media/logo.png">
+</head>
+<body>
+
+    <header class="header">
+
+        <div class="left-header">
+            <button class="icon-btn" id="menuBtn">☰</button>
+            <div class="logo">
+                <img src="Media/logo.png" alt="logo" width="40px">
+                <p>YourTube</p>
+            </div>
+        </div>
+
+        <div class="right-header">
+            <img class="user-profile" src="Media/default-avatar-profile-icon.avif"
+                alt="Profile">
+        </div>
+
+    </header>
+
+    <!-- SIDEBAR -->
+    <div class="sidebar" id="sidebar" data-open="true">
+
+        <div class="side-section">
+            <a class="side-link " href="index.html">🏠 <p>Home</p></a>
+            <a class="side-link active" href="shorts1.html">▶️ <p>Shorts</p></a>
+            <a class="side-link" href="songs.html">🎵 <p>Songs</p></a>
+        </div>
+
+        <hr>
+
+        <div class="side-section">
+            <h3>You &gt</h3>
+            <a class="side-link" href="about.html">✨ <p>About</p></a>
+            <a class="side-link" href="help.html">❓ <p>Help</p></a>
+            <a class="side-link" href="contact.html">📞 <p>Contact</p></a>
+        </div>
+
+    </div>
+
+    <div class="main-content" id="mainContent">
+        <video class="myShort" id="myVideo" controls src="Media/short2.mp4" autoplay></video>
+        <div class="video-info">
+            <img src="Media/profile10.jpg" class="channel-img">
+            <div>
+                <h3>Top 10 most fun Books Day</h3>
+                <p>@ForgeCoreCo</p>
+            </div>
+        </div>
+        <br>
+        <button class="next" title="open on YouTube">
+            <a href="https://www.youtube.com/shorts/hnF7cLI7qcQ" target="_blank">
+                <img src="Media/logo.ico">
+            </a>
+        </button>
+    </div>
+
+    <script src="java.js"></script>
+    <script>
+        document.addEventListener('keydown', (event) => {
+            if (event.key === 'ArrowDown') {
+            event.preventDefault();
+            window.location.href = "shorts3.html";
+            } 
+            else if (event.key === 'ArrowUp') {
+            event.preventDefault();
+            window.location.href = "shorts1.html";
+            }
+        });
+    </script>
+    
+</body>
+</html>
